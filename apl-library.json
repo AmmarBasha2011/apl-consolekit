@@ -1,20 +1,20 @@
 {
-  "name": "consolekit",
-  "package": "consolekit",
-  "version": "1.0.0",
-  "title": "مكتبة consolekit — مكتبة consolekit للغة APL للغة APL",
-  "description": "مكتبة consolekit للغة APL. كلمات عربية للغة APL تلف حزمة consolekit.",
-  "entry": "consolekit_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "consolekit"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "consolekit"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-consolekit"
+ "name": "consolekit",
+ "package": "consolekit",
+ "version": "1.0.0",
+ "title": "مكتبة consolekit للغة APL",
+ "description": "مكتبة consolekit للغة APL. كلمات عربية للغة APL تلف حزمة consolekit.",
+ "entry": "consolekit_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "consolekit"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "consolekit"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-consolekit"
 }
